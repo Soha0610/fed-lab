@@ -1,1 +1,1 @@
-"function greet() { return 'Hello from Bob!'; }" 
+function greet() { return 'Hello from Alice and Bob!'; }
